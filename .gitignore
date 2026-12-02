@@ -1,0 +1,19 @@
+# Private planning docs — not for GitHub
+/TRACKER.md
+/ROADMAP.md
+/PROJECTS.md
+/CERTIFICATES.md
+/logs/
+/notes/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
